@@ -14,15 +14,26 @@ const QUERY = `{ user(login: "${LOGIN}") {
 
 async function load() {
   if (process.argv[2]) return JSON.parse(readFileSync(process.argv[2], 'utf8')).data.user;
-  const res = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: { authorization: `bearer ${process.env.GITHUB_TOKEN}`, 'content-type': 'application/json', 'user-agent': 'profile-year' },
-    body: JSON.stringify({ query: QUERY }),
-  });
-  if (!res.ok) throw new Error(`GitHub answered ${res.status}`);
-  const json = await res.json();
-  if (json.errors) throw new Error(JSON.stringify(json.errors));
-  return json.data.user;
+  // GitHub's API sometimes answers 502 or drops the connection; try four times, waiting 2, 4 and 8 s, before failing.
+  // A 4xx (a bad token) or a GraphQL error is not worth retrying.
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch('https://api.github.com/graphql', {
+        method: 'POST',
+        headers: { authorization: `bearer ${process.env.GITHUB_TOKEN}`, 'content-type': 'application/json', 'user-agent': 'profile-year' },
+        body: JSON.stringify({ query: QUERY }),
+      });
+      if (!res.ok) throw Object.assign(new Error(`GitHub answered ${res.status}`), { final: res.status < 500 && res.status !== 429 });
+      const json = await res.json();
+      if (json.errors) throw Object.assign(new Error(JSON.stringify(json.errors)), { final: true });
+      return json.data.user;
+    } catch (e) {
+      if (e.final || attempt === 4) throw e;
+      const wait = 2000 * 2 ** (attempt - 1);
+      console.warn(`attempt ${attempt} failed (${e.message}); trying again in ${wait / 1000} s`);
+      await new Promise((r) => setTimeout(r, wait));
+    }
+  }
 }
 
 const THEMES = {
