@@ -25,6 +25,7 @@ These are the ones I'd show you first.
 
 ### Notes from production
 
+- [**I rebuilt my spreadsheet Q&A app for Android**](https://dev.to/saksham653/i-rebuilt-my-spreadsheet-qa-app-for-android-reading-indian-numbers-was-the-hard-part-48gd): reading Indian numbers was the hard part (LUMIQ)
 - [**Refuse, don’t repair**](https://saksham.sqaron.dev/writing/refuse-dont-repair/): building accounting books that can’t go wrong
 - [**Releases that prove themselves**](https://saksham.sqaron.dev/writing/releases-that-prove-themselves/): zero-downtime deploys for a backend people use all day
 - [**One warm browser**](https://saksham.sqaron.dev/writing/one-warm-browser/): printing a day’s bills, Hindi included, from a Python backend
