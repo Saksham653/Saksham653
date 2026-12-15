@@ -1,0 +1,49 @@
+{
+  "username": "Saksham653",
+  "name": "Saksham Srivastava",
+  "blocks": "SAKSHAM",
+  "headline": ["I build the part", "nobody sees, and", "everybody depends on."],
+  "role": "Backend, AI and full-stack engineer · Lucknow, India",
+  "site": "https://saksham.sqaron.dev/",
+  "face": { "x": 100, "y": 22, "width": 250, "height": 250, "edge": 13 },
+  "numbers": [["872", "APIs in production"], ["8,951", "tests"], ["158", "tables"], ["0 s", "downtime"]],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://saksham.sqaron.dev/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/saksham-srivastava-dev/" },
+    { "label": "Résumé", "icon": "file", "url": "https://saksham653.github.io/resume.pdf" },
+    { "label": "Writing", "icon": "devdotto", "url": "https://dev.to/saksham653" },
+    { "label": "Email", "icon": "mail", "url": "mailto:sakshamsrivastava7000@gmail.com" }
+  ],
+  "intro": "I'm a backend, AI and full-stack engineer from Lucknow, India, and a co-founder of [Sqaron Technologies](https://sqaron.dev/). I built the production backend that a multi-firm grain-trading business runs on every day, and I ship products of my own.",
+  "about": [
+    ["LUMIQ 2.0 for Android: ask a sheet, every number checked", "now"],
+    ["run OSHT – Agro Trading's backend: 872 APIs, 8,951 tests", "every day"],
+    ["co-found Sqaron Technologies, build all of Clonix's backend", "Aug 2026"],
+    ["ship StockWaves: a shop's stock, counted in rupees", "Mar 2026"],
+    ["start freelancing: full-stack and AI apps for clients", "Jan 2024"],
+    ["init: B.Tech in Computer Science (Data Science & AI), SRMU", "2023"]
+  ],
+  "projects": [
+    { "id": "lumiq", "title": "LUMIQ", "kicker": "Android app · built solo", "url": "https://lumiq-android.vercel.app/", "code": "https://github.com/Saksham653/LUMIQ",
+      "text": ["Open a CSV or Excel file on your phone and ask it", "anything, in English or Hindi. Every number is worked", "out on the phone and checked. The rows never leave it."],
+      "facts": "390 tests · 66 MB APK · 0 rows uploaded", "tags": ["React Native", "Expo", "TypeScript", "Groq"], "front": "your sheet", "side": "answered, and checked" },
+    { "id": "osht", "title": "OSHT – Agro Trading", "kicker": "Production backend · private", "url": "https://saksham.sqaron.dev/work/osht/",
+      "text": ["The backend a grain-trading business runs on: orders,", "lorries, double-entry books, payments, and papers read", "by OCR. Bills now print 6.8 times faster."],
+      "facts": "872 APIs · 8,951 tests · 158 tables", "tags": ["Python", "FastAPI", "PostgreSQL", "OCR"], "front": "the lorry", "side": "the 872 APIs behind it" },
+    { "id": "stockwaves", "title": "StockWaves", "kicker": "Web app and API · built solo", "url": "https://stockwaves.netlify.app/", "code": "https://github.com/Saksham653/inventory-management-system",
+      "text": ["Inventory for Indian shops, counted in rupees: what is", "stuck, what runs out next and what to order, sent as", "one WhatsApp message every morning."],
+      "facts": "bill photo to stock · stock ledger · live demo", "tags": ["FastAPI", "PostgreSQL", "React", "WhatsApp"], "front": "boxes on a shelf", "side": "the money stuck in them" },
+    { "id": "clonix", "title": "Clonix", "kicker": "Co-founder · the whole backend", "url": "https://clonix-tau.vercel.app/",
+      "text": ["Point it at any website and get back what an AI editor", "can build with: design tokens, components and packs", "for Cursor, Claude Code and Windsurf."],
+      "facts": "Chrome extension · engine · dashboard", "tags": ["Backend", "APIs", "Chrome extension"], "front": "any website", "side": "code an AI can build on" }
+  ],
+  "stack": ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Docker", "Linux", "Redis", "Pytest", "TypeScript", "React", "Next.js", "Expo", "Node.js", "Supabase", "LangChain", "Claude"],
+  "writing": [
+    ["I rebuilt my spreadsheet Q&A app for Android", "https://dev.to/saksham653/i-rebuilt-my-spreadsheet-qa-app-for-android-reading-indian-numbers-was-the-hard-part-48gd", "reading Indian numbers was the hard part"],
+    ["Refuse, don’t repair", "https://saksham.sqaron.dev/writing/refuse-dont-repair/", "building accounting books that can’t go wrong"],
+    ["Releases that prove themselves", "https://saksham.sqaron.dev/writing/releases-that-prove-themselves/", "zero-downtime deploys for a backend people use all day"],
+    ["One warm browser", "https://saksham.sqaron.dev/writing/one-warm-browser/", "printing a day’s bills, Hindi included, from Python"],
+    ["The model reads, the code decides", "https://saksham.sqaron.dev/writing/the-model-reads-the-code-decides/", "AI document reading that can’t put a wrong number in the books"]
+  ],
+  "closing": "Open to backend, AI and full-stack roles, and to freelance work"
+}

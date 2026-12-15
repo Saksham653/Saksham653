@@ -1,0 +1,7 @@
+{
+  "name": "saksham653-profile",
+  "private": true,
+  "type": "module",
+  "scripts": { "fetch": "node fetch.mjs", "render": "node render.mjs", "preview": "node preview.mjs" },
+  "dependencies": { "opentype.js": "2.0.2", "sharp": "0.35.6", "simple-icons": "16.41.0" }
+}

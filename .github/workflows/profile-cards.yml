@@ -1,0 +1,46 @@
+# Redraws the profile cards with the day's real GitHub numbers: every morning India time, by hand, and when something in
+# profile/ changes (but not when only the cards it drew do).
+name: Profile cards
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['profile/**', '!profile/cards/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+      - run: npm ci --no-fund --no-audit
+        working-directory: profile
+      - run: node fetch.mjs
+        working-directory: profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node render.mjs
+        working-directory: profile
+      - name: Commit if something changed
+        run: |
+          git add README.md assets/year.json profile/cards
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cards: redraw'
+          git push
