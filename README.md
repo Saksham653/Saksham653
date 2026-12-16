@@ -24,9 +24,9 @@ I'm a backend, AI and full-stack engineer from Lucknow, India, and a co-founder 
 
 <img src="profile/cards/stack.svg" width="846" height="271" alt="Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Docker, Linux, Redis, Pytest, TypeScript, React, Next.js, Expo, Node.js, Supabase, LangChain, Claude">
 
-<img src="profile/cards/numbers.svg" width="846" height="291" alt="Public GitHub work: 367 commits this year, 30 pull requests, 7 issues, 34 stars, 16 repos">
+<img src="profile/cards/numbers.svg" width="846" height="291" alt="Public GitHub work: 368 commits this year, 30 pull requests, 7 issues, 34 stars, 16 repos">
 
-<a href="https://saksham653.github.io/year/"><img src="profile/cards/year.svg" width="846" height="330" alt="1,708 contributions in the last year, longest streak 33 days"></a>
+<a href="https://saksham653.github.io/year/"><img src="profile/cards/year.svg" width="846" height="330" alt="1,709 contributions in the last year, longest streak 33 days"></a>
 
 ### Notes from production
 
